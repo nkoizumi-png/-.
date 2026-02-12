@@ -1,0 +1,1463 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>運輸・物流業界 完全網羅 組織構造・相関図 2025年版</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: "Yu Gothic", "Meiryo", "Hiragino Kaku Gothic ProN", sans-serif;
+            line-height: 1.8;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 30px;
+            background: #f8f9fa;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        
+        .stat-card h3 {
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+        
+        .stat-card .number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #2a5298;
+        }
+        
+        nav {
+            background: #34495e;
+            padding: 15px 30px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 5px;
+            transition: background 0.3s;
+            font-weight: 500;
+        }
+        
+        nav a:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        section {
+            margin-bottom: 60px;
+        }
+        
+        section h2 {
+            font-size: 2em;
+            color: #2a5298;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #2a5298;
+        }
+        
+        .layer {
+            margin-bottom: 40px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .layer:hover {
+            transform: translateX(10px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        
+        .layer-1 { background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%); }
+        .layer-2 { background: linear-gradient(135deg, #a29bfe 0%, #6c5ce7 100%); color: white; }
+        .layer-3 { background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%); color: white; }
+        .layer-4 { background: linear-gradient(135deg, #fd79a8 0%, #e84393 100%); color: white; }
+        .layer-5 { background: linear-gradient(135deg, #55efc4 0%, #00b894 100%); }
+        .layer-6 { background: linear-gradient(135deg, #fab1a0 0%, #e17055 100%); color: white; }
+        .layer-7 { background: linear-gradient(135deg, #dfe6e9 0%, #b2bec3 100%); }
+        
+        .layer h3 {
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .layer-badge {
+            background: rgba(255,255,255,0.3);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.6em;
+        }
+        
+        .layer h4 {
+            font-size: 1.3em;
+            margin: 20px 0 15px 0;
+            padding-left: 15px;
+            border-left: 4px solid rgba(255,255,255,0.5);
+        }
+        
+        .company-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .company-card {
+            background: rgba(255,255,255,0.95);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            color: #333;
+        }
+        
+        .company-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        
+        .company-card h5 {
+            font-size: 1.2em;
+            color: #2a5298;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #2a5298;
+            padding-bottom: 8px;
+        }
+        
+        .company-info {
+            font-size: 0.9em;
+            line-height: 1.6;
+        }
+        
+        .company-info p {
+            margin: 5px 0;
+        }
+        
+        .info-label {
+            font-weight: bold;
+            color: #555;
+            display: inline-block;
+            min-width: 100px;
+        }
+        
+        .process-flow {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            margin: 30px 0;
+        }
+        
+        .flow-step {
+            display: flex;
+            align-items: center;
+            margin: 20px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 5px solid #2a5298;
+        }
+        
+        .flow-number {
+            background: #2a5298;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+        
+        .flow-content {
+            flex: 1;
+        }
+        
+        .flow-content h4 {
+            font-size: 1.3em;
+            color: #2a5298;
+            margin-bottom: 8px;
+        }
+        
+        .contract-types {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+        
+        .contract-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        
+        .contract-card:hover {
+            transform: translateY(-8px);
+        }
+        
+        .contract-card h4 {
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            border-bottom: 2px solid rgba(255,255,255,0.3);
+            padding-bottom: 10px;
+        }
+        
+        .contract-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .contract-card li {
+            padding: 8px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .contract-card li:before {
+            content: "📄";
+            position: absolute;
+            left: 0;
+        }
+        
+        .issue-box {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .issue-box h4 {
+            color: #856404;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .issue-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .issue-box li {
+            padding: 8px 0;
+            padding-left: 30px;
+            position: relative;
+            color: #856404;
+        }
+        
+        .issue-box li:before {
+            content: "⚠";
+            position: absolute;
+            left: 0;
+            font-size: 1.2em;
+        }
+        
+        .solution-box {
+            background: #d1ecf1;
+            border: 2px solid #17a2b8;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .solution-box h4 {
+            color: #0c5460;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .solution-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .solution-box li {
+            padding: 8px 0;
+            padding-left: 30px;
+            position: relative;
+            color: #0c5460;
+        }
+        
+        .solution-box li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            font-size: 1.5em;
+            color: #28a745;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .comparison-table th {
+            background: #2a5298;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-size: 1.1em;
+        }
+        
+        .comparison-table td {
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .comparison-table tr:hover {
+            background: #f8f9fa;
+        }
+        
+        .relationship-matrix {
+            margin: 30px 0;
+            overflow-x: auto;
+        }
+        
+        .matrix-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .matrix-table th,
+        .matrix-table td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+        
+        .matrix-table th {
+            background: #34495e;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .power-high {
+            background: #e74c3c;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .power-medium {
+            background: #f39c12;
+            color: white;
+        }
+        
+        .power-low {
+            background: #95a5a6;
+            color: white;
+        }
+        
+        .trend-section {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+        
+        .trend-section h3 {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+        
+        .trend-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .trend-item {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .trend-item h4 {
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .container {
+                box-shadow: none;
+            }
+            
+            nav {
+                display: none;
+            }
+            
+            .layer:hover {
+                transform: none;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+            
+            .stats {
+                grid-template-columns: 1fr;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .company-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .contract-types {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚚 運輸・物流業界 完全網羅図 📦</h1>
+            <p>7層構造分析 × 契約書フロー × 電子化・AI活用課題 | 2025年最新版</p>
+        </header>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <h3>市場規模</h3>
+                <div class="number">約25兆円</div>
+            </div>
+            <div class="stat-card">
+                <h3>主要企業数</h3>
+                <div class="number">85,000社+</div>
+            </div>
+            <div class="stat-card">
+                <h3>トラック事業者</h3>
+                <div class="number">63,000社</div>
+            </div>
+            <div class="stat-card">
+                <h3>貨物利用運送</h3>
+                <div class="number">22,000社</div>
+            </div>
+            <div class="stat-card">
+                <h3>宅配便取扱</h3>
+                <div class="number">49億個/年</div>
+            </div>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="#structure">業界構造</a></li>
+                <li><a href="#companies">主要企業</a></li>
+                <li><a href="#process">業務フロー</a></li>
+                <li><a href="#contracts">契約書類型</a></li>
+                <li><a href="#issues">業界課題</a></li>
+                <li><a href="#solutions">電子化・AI活用</a></li>
+                <li><a href="#matrix">力関係マトリクス</a></li>
+                <li><a href="#trends">今後の展望</a></li>
+            </ul>
+        </nav>
+        
+        <div class="content">
+            <!-- ========== 7層構造 ========== -->
+            <section id="structure">
+                <h2>📊 運輸・物流業界の7層構造</h2>
+                <p style="font-size: 1.1em; color: #666; margin-bottom: 30px;">
+                    運輸・物流業界は、荷主を頂点とした多重下請け構造（最大4次下請け）が特徴。2024年施行の改正貨物自動車運送事業法により「実運送体制管理簿」の作成が義務化され、透明性向上が図られている。
+                </p>
+                
+                <div class="layer layer-1">
+                    <h3>
+                        <span class="layer-badge">第1層</span>
+                        荷主企業（Shipper）
+                    </h3>
+                    <p>
+                        <strong>役割：</strong>製造業、小売業、EC事業者など、物流サービスの発注者。物流業務のアウトソーシングニーズの高まりにより、3PL（Third Party Logistics）への委託が増加。
+                    </p>
+                    <h4>💡 主要荷主セグメント</h4>
+                    <div class="company-grid">
+                        <div class="company-card">
+                            <h5>製造業</h5>
+                            <div class="company-info">
+                                <p>トヨタ自動車、パナソニック、ソニー、日立製作所など</p>
+                                <p><span class="info-label">特徴：</span>完成品・部品の国内外輸送、ジャストインタイム配送</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>小売・EC</h5>
+                            <div class="company-info">
+                                <p>Amazon、楽天、イオン、セブン&アイHD</p>
+                                <p><span class="info-label">特徴：</span>多頻度小口配送、当日配送ニーズ</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>食品・飲料</h5>
+                            <div class="company-info">
+                                <p>キリン、サントリー、日本ハム、味の素</p>
+                                <p><span class="info-label">特徴：</span>温度管理、鮮度保持、トレーサビリティ</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>医薬品</h5>
+                            <div class="company-info">
+                                <p>武田薬品、アステラス製薬、第一三共</p>
+                                <p><span class="info-label">特徴：</span>厳格な温度管理、セキュリティ、法規制対応</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="layer layer-2">
+                    <h3>
+                        <span class="layer-badge">第2層</span>
+                        総合物流企業（メガ3PL）
+                    </h3>
+                    <p>
+                        <strong>役割：</strong>荷主から直接受注し、輸送・保管・荷役・流通加工など包括的な物流サービスを提供。自社アセット+協力会社ネットワークで対応。
+                    </p>
+                    <h4>🏢 国内大手トップ10</h4>
+                    <div class="company-grid">
+                        <div class="company-card">
+                            <h5>日本郵政</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約12兆円（郵便・物流事業）</p>
+                                <p><span class="info-label">従業員：</span>約38万人</p>
+                                <p><span class="info-label">事業：</span>国内物流、国際物流、ロジスティクス</p>
+                                <p><span class="info-label">特徴：</span>全国2.4万局の郵便局ネットワーク</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>日本通運（NIPPON EXPRESS HD）</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約2.2兆円</p>
+                                <p><span class="info-label">従業員：</span>約7.4万人</p>
+                                <p><span class="info-label">本社：</span>東京都千代田区</p>
+                                <p><span class="info-label">特徴：</span>国内最大の総合物流企業、グローバル展開</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>ヤマトホールディングス</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約1.8兆円</p>
+                                <p><span class="info-label">従業員：</span>約22.4万人</p>
+                                <p><span class="info-label">シェア：</span>宅配便市場 約40%（国内1位）</p>
+                                <p><span class="info-label">特徴：</span>クロネコヤマト、クール宅急便</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>SGホールディングス（佐川急便）</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約1.5兆円</p>
+                                <p><span class="info-label">従業員：</span>約8.1万人</p>
+                                <p><span class="info-label">シェア：</span>宅配便市場 約28%（国内2位）</p>
+                                <p><span class="info-label">特徴：</span>法人向けに強み、30ヶ国に拠点</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>日本郵船</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約2.5兆円</p>
+                                <p><span class="info-label">従業員：</span>約3.5万人</p>
+                                <p><span class="info-label">事業：</span>海運大手3社（NYK）、コンテナ船・LNG船</p>
+                                <p><span class="info-label">特徴：</span>グローバル海上輸送ネットワーク</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>商船三井</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約1.8兆円</p>
+                                <p><span class="info-label">従業員：</span>約1万人</p>
+                                <p><span class="info-label">事業：</span>海運大手3社、ドライバルク・自動車船</p>
+                                <p><span class="info-label">特徴：</span>環境技術への投資</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>川崎汽船</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約1.0兆円</p>
+                                <p><span class="info-label">従業員：</span>約6,000人</p>
+                                <p><span class="info-label">事業：</span>海運大手3社、世界最大級のドライバルク船隊</p>
+                                <p><span class="info-label">特徴：</span>AI・IoT活用の先進運航管理</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>セイノーホールディングス（西濃運輸）</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約7,400億円</p>
+                                <p><span class="info-label">従業員：</span>約3.5万人</p>
+                                <p><span class="info-label">特徴：</span>カンガルー便、特別積合せ輸送に強み</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>センコーグループHD</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約7,100億円</p>
+                                <p><span class="info-label">従業員：</span>約2.8万人</p>
+                                <p><span class="info-label">特徴：</span>ファッション物流拡大、システム開発買収</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>近鉄エクスプレス</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約6,800億円</p>
+                                <p><span class="info-label">従業員：</span>約2.1万人</p>
+                                <p><span class="info-label">特徴：</span>国際航空貨物フォワーダー大手</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="layer layer-3">
+                    <h3>
+                        <span class="layer-badge">第3層</span>
+                        地域中堅物流企業（元請け運送事業者）
+                    </h3>
+                    <p>
+                        <strong>役割：</strong>総合物流企業から地域輸送を受託、または地域荷主と直接取引。自社車両+協力会社で輸送網を構築。
+                    </p>
+                    <h4>🚛 主要中堅企業（売上100億円〜1,000億円規模）</h4>
+                    <div class="company-grid">
+                        <div class="company-card">
+                            <h5>福山通運</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約2,500億円</p>
+                                <p><span class="info-label">エリア：</span>中国・四国地方に強み</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>SBSホールディングス</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約2,400億円</p>
+                                <p><span class="info-label">特徴：</span>M&Aによる事業拡大</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>山九</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約6,500億円</p>
+                                <p><span class="info-label">特徴：</span>プラント物流・重量物輸送</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>鴻池運輸</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約1,800億円</p>
+                                <p><span class="info-label">特徴：</span>鉄鋼・化学品輸送</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>丸全昭和運輸</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約1,100億円</p>
+                                <p><span class="info-label">特徴：</span>3PL、医薬品物流</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>ハマキョウレックス</h5>
+                            <div class="company-info">
+                                <p><span class="info-label">売上高：</span>約900億円</p>
+                                <p><span class="info-label">特徴：</span>食品物流特化</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="layer layer-4">
+                    <h3>
+                        <span class="layer-badge">第4層</span>
+                        貨物利用運送事業者（水屋系・ブローカー）
+                    </h3>
+                    <p>
+                        <strong>役割：</strong>自社車両を持たず、荷主と実運送事業者を仲介。配車マッチング機能。約22,000社が登録。
+                    </p>
+                    <div class="issue-box">
+                        <h4>⚠ 構造的問題点</h4>
+                        <ul>
+                            <li>電話1本で開業可能な参入障壁の低さ → 「水屋系」の増加</li>
+                            <li>情報の非対称性：実運送事業者が把握されない</li>
+                            <li>中間マージンの累積：10%×複数層 = 実運送事業者への運賃圧迫</li>
+                            <li>責任の所在不明確：事故・トラブル時の対応困難</li>
+                            <li>契約書不在：FAX・電話のみの口頭取引</li>
+                        </ul>
+                    </div>
+                    <p style="margin-top: 20px;">
+                        <strong>法規制：</strong>2024年改正法により、元請けは「実運送体制管理簿」の作成が義務化。何次請けか・実運送事業者名・対価を記載し、1年間保存。
+                    </p>
+                </div>
+                
+                <div class="layer layer-5">
+                    <h3>
+                        <span class="layer-badge">第5層</span>
+                        中小実運送事業者（1次〜2次下請け）
+                    </h3>
+                    <p>
+                        <strong>役割：</strong>自社車両（5〜50台規模）で実際の輸送を実施。元請けまたは貨物利用運送事業者から受注。
+                    </p>
+                    <h4>📊 実態データ（国交省調査）</h4>
+                    <div class="company-grid">
+                        <div class="company-card">
+                            <h5>下請け利用率</h5>
+                            <div class="company-info">
+                                <p>約70%の事業者が下請けを利用</p>
+                                <p>委託金額：受託額の9割が最多（70%）</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>下請け受注率</h5>
+                            <div class="company-info">
+                                <p>約80%の事業者が下請け仕事を受注</p>
+                                <p>そのうち49%が更に孫請けへ再委託</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>資本金別分析</h5>
+                            <div class="company-info">
+                                <p>1,000万円以下：33%が2次請け、15%が3次請け以上</p>
+                                <p>零細ほど下層に位置する傾向</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>契約書面化率</h5>
+                            <div class="company-info">
+                                <p>資本金が少ないほど書面化されていない</p>
+                                <p>附帯業務の記載なし多数</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="layer layer-6">
+                    <h3>
+                        <span class="layer-badge">第6層</span>
+                        零細実運送事業者（3次〜4次下請け）
+                    </h3>
+                    <p>
+                        <strong>役割：</strong>車両1〜5台の零細事業者。スポット案件、繁忙期対応。最も運賃が圧迫される層。
+                    </p>
+                    <div class="issue-box">
+                        <h4>⚠ 深刻な労働環境</h4>
+                        <ul>
+                            <li>適正運賃の未収受：元請けの1/3〜1/2まで低下</li>
+                            <li>長時間労働：荷待ち時間（平均1.5時間）が無償</li>
+                            <li>附帯業務の無償化：荷積み・荷卸し・検品が契約外</li>
+                            <li>燃料費負担：サーチャージ転嫁されず</li>
+                            <li>2024年問題：年960時間上限規制で収入減懸念</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="layer layer-7">
+                    <h3>
+                        <span class="layer-badge">第7層</span>
+                        個人事業主ドライバー
+                    </h3>
+                    <p>
+                        <strong>役割：</strong>自己所有トラックで傭車契約。Amazon Flex、軽貨物配送など。ギグエコノミー化が進行。
+                    </p>
+                    <h4>🚗 新しい配送形態</h4>
+                    <div class="company-grid">
+                        <div class="company-card">
+                            <h5>Amazon Flex</h5>
+                            <div class="company-info">
+                                <p>個人事業主に直接配送委託</p>
+                                <p>時給制（1,800円〜2,500円）</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>エコ配フレックス（アスクル）</h5>
+                            <div class="company-info">
+                                <p>軽貨物ドライバーのマッチング</p>
+                                <p>配送単価制</p>
+                            </div>
+                        </div>
+                        <div class="company-card">
+                            <h5>軽貨物マッチングプラットフォーム</h5>
+                            <div class="company-info">
+                                <p>PickGo、ハコベルなど</p>
+                                <p>デジタル配車システム</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- ========== 業務プロセスフロー ========== -->
+            <section id="process">
+                <h2>🔄 物流業務プロセスと契約発生ポイント</h2>
+                
+                <div class="process-flow">
+                    <div class="flow-step">
+                        <div class="flow-number">1</div>
+                        <div class="flow-content">
+                            <h4>受注・見積段階</h4>
+                            <p><strong>荷主 → 元請け：</strong>物流委託の引き合い</p>
+                            <p><strong>発生契約：</strong>守秘義務契約（NDA）、基本取引契約書（検討中）</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="flow-number">2</div>
+                        <div class="flow-content">
+                            <h4>契約締結</h4>
+                            <p><strong>荷主 ⇔ 元請け：</strong>物流委託基本契約書、運送委託基本契約書、倉庫寄託契約書</p>
+                            <p><strong>内容：</strong>運賃体系、燃料サーチャージ、附帯業務範囲、責任分界点、保険</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="flow-number">3</div>
+                        <div class="flow-content">
+                            <h4>配車・実運送委託</h4>
+                            <p><strong>元請け → 下請け：</strong>運送委託契約（個別）、傭車契約、実運送体制管理簿</p>
+                            <p><strong>問題：</strong>口頭・FAXのみが多く、附帯業務や対価が不明確</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="flow-number">4</div>
+                        <div class="flow-content">
+                            <h4>輸送実行</h4>
+                            <p><strong>実運送事業者：</strong>集荷 → 輸送 → 配達</p>
+                            <p><strong>発生文書：</strong>運送状、配送伝票、検収書、荷受書</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="flow-number">5</div>
+                        <div class="flow-content">
+                            <h4>保管・倉庫業務</h4>
+                            <p><strong>倉庫事業者：</strong>入庫 → 保管 → 流通加工 → 出庫</p>
+                            <p><strong>発生契約：</strong>倉庫寄託契約、倉庫寄託約款、入出庫作業契約</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="flow-number">6</div>
+                        <div class="flow-content">
+                            <h4>検収・検品</h4>
+                            <p><strong>荷主側：</strong>数量確認、品質確認、破損チェック</p>
+                            <p><strong>発生文書：</strong>検収書、納品書、受領書</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="flow-number">7</div>
+                        <div class="flow-content">
+                            <h4>請求・支払</h4>
+                            <p><strong>元請け → 荷主：</strong>請求書（運賃・料金・附帯業務料）</p>
+                            <p><strong>下請け → 元請け：</strong>請求書（運賃の8〜9割）</p>
+                            <p><strong>問題：</strong>支払サイト長期化、運賃の一方的据え置き</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="flow-number">8</div>
+                        <div class="flow-content">
+                            <h4>トラブル対応</h4>
+                            <p><strong>事故・破損時：</strong>損害賠償協議、保険請求</p>
+                            <p><strong>発生契約：</strong>損害賠償契約、示談書、保険金請求書</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- ========== 契約書類型 ========== -->
+            <section id="contracts">
+                <h2>📑 発生する契約書の網羅的類型</h2>
+                
+                <div class="contract-types">
+                    <div class="contract-card">
+                        <h4>1. 基本契約書類</h4>
+                        <ul>
+                            <li>物流委託基本契約書</li>
+                            <li>運送委託基本契約書</li>
+                            <li>3PL基本契約書</li>
+                            <li>倉庫寄託契約書</li>
+                            <li>物流業務受託基本契約書</li>
+                            <li>業務委託基本契約書</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="contract-card">
+                        <h4>2. 個別運送契約</h4>
+                        <ul>
+                            <li>運送状（Waybill）</li>
+                            <li>個別運送契約書</li>
+                            <li>傭車契約書</li>
+                            <li>チャーター契約書</li>
+                            <li>定期運行契約書</li>
+                            <li>スポット運送契約書</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="contract-card">
+                        <h4>3. 倉庫関連契約</h4>
+                        <ul>
+                            <li>倉庫寄託約款（標準倉庫寄託約款）</li>
+                            <li>倉庫賃貸借契約書</li>
+                            <li>入出庫作業契約書</li>
+                            <li>流通加工業務委託契約書</li>
+                            <li>在庫管理契約書</li>
+                            <li>冷蔵倉庫契約書</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="contract-card">
+                        <h4>4. 附帯業務契約</h4>
+                        <ul>
+                            <li>荷役作業契約書</li>
+                            <li>梱包・包装業務契約書</li>
+                            <li>ピッキング作業契約書</li>
+                            <li>検品・検収業務契約書</li>
+                            <li>ラベル貼付作業契約書</li>
+                            <li>荷待ち時間料金覚書</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="contract-card">
+                        <h4>5. 下請・再委託契約</h4>
+                        <ul>
+                            <li>下請運送契約書</li>
+                            <li>孫請運送契約書</li>
+                            <li>再委託承諾書</li>
+                            <li>実運送体制管理簿（法定）</li>
+                            <li>協力会社契約書</li>
+                            <li>運送体制台帳</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="contract-card">
+                        <h4>6. 料金関連契約</h4>
+                        <ul>
+                            <li>運賃表・料金表</li>
+                            <li>燃料サーチャージ契約書</li>
+                            <li>有料道路利用料覚書</li>
+                            <li>附帯業務料金表</li>
+                            <li>車両留置料契約書</li>
+                            <li>待機時間料金覚書</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="contract-card">
+                        <h4>7. 保険関連契約</h4>
+                        <ul>
+                            <li>運送保険契約書</li>
+                            <li>貨物保険契約書</li>
+                            <li>倉庫寄託者賠償責任保険</li>
+                            <li>自動車保険契約書</li>
+                            <li>労災保険関連書類</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="contract-card">
+                        <h4>8. コンプライアンス関連</h4>
+                        <ul>
+                            <li>秘密保持契約書（NDA）</li>
+                            <li>個人情報取扱契約書</li>
+                            <li>セキュリティ契約書</li>
+                            <li>環境対応覚書</li>
+                            <li>法令遵守誓約書</li>
+                            <li>取引行動規範同意書</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="contract-card">
+                        <h4>9. システム関連契約</h4>
+                        <ul>
+                            <li>WMS（倉庫管理システム）利用契約</li>
+                            <li>TMS（輸配送管理システム）利用契約</li>
+                            <li>EDI接続契約書</li>
+                            <li>API利用契約書</li>
+                            <li>データ連携契約書</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="contract-card">
+                        <h4>10. トラブル対応契約</h4>
+                        <ul>
+                            <li>損害賠償契約書</li>
+                            <li>示談書</li>
+                            <li>クレーム対応覚書</li>
+                            <li>遅延補償契約書</li>
+                            <li>紛失・破損時合意書</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="contract-card">
+                        <h4>11. 国際物流契約</h4>
+                        <ul>
+                            <li>国際輸送契約書</li>
+                            <li>フォワーディング契約書</li>
+                            <li>通関業務委託契約書</li>
+                            <li>海上運送契約書（B/L）</li>
+                            <li>航空運送契約書（AWB）</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="contract-card">
+                        <h4>12. その他重要契約</h4>
+                        <ul>
+                            <li>環境配慮覚書（グリーン物流）</li>
+                            <li>BCP（事業継続計画）覚書</li>
+                            <li>品質保証契約書</li>
+                            <li>監査受入同意書</li>
+                            <li>KPI設定契約書</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- ========== 業界課題 ========== -->
+            <section id="issues">
+                <h2>⚠ 業界が抱える構造的課題</h2>
+                
+                <div class="issue-box">
+                    <h4>📉 2024年問題</h4>
+                    <ul>
+                        <li>時間外労働の上限規制（年960時間）適用開始</li>
+                        <li>ドライバー不足の深刻化（2030年に24万人不足予測）</li>
+                        <li>輸送能力の14%減少リスク</li>
+                        <li>物流コスト上昇圧力</li>
+                    </ul>
+                </div>
+                
+                <div class="issue-box">
+                    <h4>📄 契約書面化の遅れ</h4>
+                    <ul>
+                        <li>口頭・FAXのみの取引慣行（特に中小零細）</li>
+                        <li>附帯業務の範囲不明確 → 無償サービス作業の常態化</li>
+                        <li>燃料サーチャージ、待機時間料の未記載</li>
+                        <li>損害賠償範囲の曖昧さ → トラブル時の長期化</li>
+                        <li>契約書保管の不備（紙ベース、倉庫保管）</li>
+                    </ul>
+                </div>
+                
+                <div class="issue-box">
+                    <h4>🔗 多重下請け構造の弊害</h4>
+                    <ul>
+                        <li>実運送事業者の把握困難</li>
+                        <li>中間マージンの累積（10%×3〜4層）</li>
+                        <li>適正運賃の未収受（下層ほど低運賃）</li>
+                        <li>責任の所在不明確</li>
+                        <li>品質管理の困難さ</li>
+                    </ul>
+                </div>
+                
+                <div class="issue-box">
+                    <h4>⏰ 長時間労働の常態化</h4>
+                    <ul>
+                        <li>荷待ち時間（平均1.5時間）が無償</li>
+                        <li>荷積み・荷卸しの手作業（契約外）</li>
+                        <li>検品・仕分け作業の無償化</li>
+                        <li>拘束時間のコントロール困難</li>
+                        <li>過労運転のリスク</li>
+                    </ul>
+                </div>
+                
+                <div class="issue-box">
+                    <h4>💻 デジタル化の遅れ</h4>
+                    <ul>
+                        <li>紙伝票・FAXの継続使用</li>
+                        <li>システム連携の不足（EDI未整備）</li>
+                        <li>リアルタイム追跡の限界</li>
+                        <li>データ活用不足（分析・最適化）</li>
+                        <li>IT投資余力の不足（特に中小）</li>
+                    </ul>
+                </div>
+            </section>
+            
+            <!-- ========== 電子化・AI活用ソリューション ========== -->
+            <section id="solutions">
+                <h2>💡 電子契約・AIレビュー・契約管理で解決できる課題</h2>
+                
+                <div class="solution-box">
+                    <h4>📱 電子契約で解決できる課題</h4>
+                    <ul>
+                        <li><strong>契約締結の迅速化：</strong>紙郵送（3〜7日）→ 即時締結、スポット案件にも対応可能</li>
+                        <li><strong>契約書の一元管理：</strong>クラウド保管で検索性向上、法定保存期間の自動管理</li>
+                        <li><strong>書面化率の向上：</strong>テンプレート活用で中小零細でも容易に作成</li>
+                        <li><strong>下請法対応：</strong>書面交付義務の確実な履行、タイムスタンプで証拠保全</li>
+                        <li><strong>コスト削減：</strong>印紙税不要、郵送費削減、保管スペース削減</li>
+                        <li><strong>監査対応：</strong>契約履歴の完全トレーサビリティ、改ざん防止</li>
+                        <li><strong>多拠点対応：</strong>地方支店・協力会社との契約も即座に完了</li>
+                        <li><strong>実運送体制管理簿との連携：</strong>電子化された契約と管理簿の自動紐付け</li>
+                    </ul>
+                </div>
+                
+                <div class="solution-box">
+                    <h4>🤖 契約書AIレビューツールで解決できる課題</h4>
+                    <ul>
+                        <li><strong>附帯業務の明確化チェック：</strong>「その他の作業」など曖昧表現を自動検出</li>
+                        <li><strong>必須条項の抜け漏れ防止：</strong>運賃・燃料サーチャージ・待機時間料の記載漏れ検出</li>
+                        <li><strong>不利条項の自動検出：</strong>過度な損害賠償条項、一方的な解除条項を警告</li>
+                        <li><strong>下請法違反リスク検知：</strong>支払期日、書面交付義務違反を事前チェック</li>
+                        <li><strong>標準約款との比較：</strong>国交省の標準運送約款との差分分析</li>
+                        <li><strong>過去契約との整合性確認：</strong>同一取引先との過去契約と条件比較</li>
+                        <li><strong>リスク条項の可視化：</strong>賠償上限、免責条項、管轄条項のリスク評価</li>
+                        <li><strong>修正案の自動生成：</strong>不備箇所の修正文案を提示</li>
+                    </ul>
+                </div>
+                
+                <div class="solution-box">
+                    <h4>📊 契約書管理サービスで解決できる課題</h4>
+                    <ul>
+                        <li><strong>契約の可視化：</strong>取引先ごと・契約種別ごとの一覧表示、更新期限アラート</li>
+                        <li><strong>実運送体制の把握：</strong>元請け→1次→2次の関係図を自動生成</li>
+                        <li><strong>契約条件の統一管理：</strong>運賃表、サーチャージ率の一元管理</li>
+                        <li><strong>更新漏れ防止：</strong>自動更新・解約期限の事前通知</li>
+                        <li><strong>版管理：</strong>契約改定の履歴管理、どの版がいつ使われたか追跡</li>
+                        <li><strong>承認フロー管理：</strong>起案→法務チェック→役員承認の電子ワークフロー</li>
+                        <li><strong>部門横断検索：</strong>全社の物流契約を横断検索、重複契約の発見</li>
+                        <li><strong>BCP対応：</strong>災害時でもクラウドから契約情報にアクセス可能</li>
+                        <li><strong>監査証跡：</strong>誰がいつ契約を閲覧・編集したか記録</li>
+                        <li><strong>データ分析：</strong>運賃推移、取引先別コスト分析、契約種別統計</li>
+                    </ul>
+                </div>
+                
+                <h3 style="margin-top: 40px; color: #2a5298;">🎯 具体的な活用シーン</h3>
+                
+                <div class="process-flow">
+                    <div class="flow-step">
+                        <div class="flow-number">1</div>
+                        <div class="flow-content">
+                            <h4>新規荷主との契約締結</h4>
+                            <p><strong>課題：</strong>郵送で1週間、印紙税・郵送費発生</p>
+                            <p><strong>解決：</strong>電子契約で即日締結、コスト削減、テンプレートで標準化</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="flow-number">2</div>
+                        <div class="flow-content">
+                            <h4>下請け契約のリーガルチェック</h4>
+                            <p><strong>課題：</strong>法務部門の負担大、附帯業務の記載漏れ頻発</p>
+                            <p><strong>解決：</strong>AIレビューで自動チェック、必須条項の抜け漏れ防止、法務部門は高度な案件に集中</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="flow-number">3</div>
+                        <div class="flow-content">
+                            <h4>実運送体制管理簿の作成</h4>
+                            <p><strong>課題：</strong>手作業で管理簿作成、下請け情報の収集困難</p>
+                            <p><strong>解決：</strong>電子契約と連携した自動生成、下請け契約から自動抽出、1年保存を自動管理</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="flow-number">4</div>
+                        <div class="flow-content">
+                            <h4>燃料サーチャージの見直し</h4>
+                            <p><strong>課題：</strong>個別交渉が必要、契約書修正の手間</p>
+                            <p><strong>解決：</strong>全契約のサーチャージ条項を一括検索、覚書で一斉変更、電子署名で迅速締結</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="flow-number">5</div>
+                        <div class="flow-content">
+                            <h4>監査・コンプライアンス対応</h4>
+                            <p><strong>課題：</strong>契約書が各拠点に分散、下請法違反のリスク</p>
+                            <p><strong>解決：</strong>全契約を一元管理、下請法チェック項目を自動確認、監査証跡の完全保全</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- ========== 力関係マトリクス ========== -->
+            <section id="matrix">
+                <h2>⚡ 業界内の力関係マトリクス</h2>
+                
+                <div class="relationship-matrix">
+                    <table class="matrix-table">
+                        <thead>
+                            <tr>
+                                <th>影響元 ＼ 影響先</th>
+                                <th>荷主</th>
+                                <th>総合物流</th>
+                                <th>地域中堅</th>
+                                <th>利用運送</th>
+                                <th>中小実運送</th>
+                                <th>零細事業者</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>荷主企業</th>
+                                <td>-</td>
+                                <td class="power-high">絶大</td>
+                                <td class="power-high">強</td>
+                                <td class="power-medium">中</td>
+                                <td class="power-low">弱</td>
+                                <td class="power-low">極弱</td>
+                            </tr>
+                            <tr>
+                                <th>総合物流企業</th>
+                                <td class="power-medium">中</td>
+                                <td>-</td>
+                                <td class="power-high">強</td>
+                                <td class="power-high">強</td>
+                                <td class="power-high">強</td>
+                                <td class="power-medium">中</td>
+                            </tr>
+                            <tr>
+                                <th>地域中堅企業</th>
+                                <td class="power-low">弱</td>
+                                <td class="power-low">弱</td>
+                                <td>-</td>
+                                <td class="power-medium">中</td>
+                                <td class="power-high">強</td>
+                                <td class="power-high">強</td>
+                            </tr>
+                            <tr>
+                                <th>貨物利用運送</th>
+                                <td class="power-low">弱</td>
+                                <td class="power-low">弱</td>
+                                <td class="power-low">弱</td>
+                                <td>-</td>
+                                <td class="power-medium">中</td>
+                                <td class="power-medium">中</td>
+                            </tr>
+                            <tr>
+                                <th>中小実運送</th>
+                                <td class="power-low">極弱</td>
+                                <td class="power-low">弱</td>
+                                <td class="power-low">弱</td>
+                                <td class="power-low">弱</td>
+                                <td>-</td>
+                                <td class="power-medium">中</td>
+                            </tr>
+                            <tr>
+                                <th>零細事業者</th>
+                                <td class="power-low">なし</td>
+                                <td class="power-low">極弱</td>
+                                <td class="power-low">極弱</td>
+                                <td class="power-low">弱</td>
+                                <td class="power-low">弱</td>
+                                <td>-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <h3 style="margin-top: 40px;">📊 企業規模別比較表</h3>
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>分類</th>
+                            <th>売上高</th>
+                            <th>従業員数</th>
+                            <th>車両台数</th>
+                            <th>対荷主交渉力</th>
+                            <th>IT投資力</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>メガ3PL</td>
+                            <td>1兆円〜</td>
+                            <td>数万人</td>
+                            <td>数千台</td>
+                            <td>高</td>
+                            <td>高</td>
+                        </tr>
+                        <tr>
+                            <td>大手総合物流</td>
+                            <td>1,000億円〜</td>
+                            <td>数千人</td>
+                            <td>数百台</td>
+                            <td>中〜高</td>
+                            <td>中〜高</td>
+                        </tr>
+                        <tr>
+                            <td>地域中堅</td>
+                            <td>100億円〜</td>
+                            <td>数百人</td>
+                            <td>50〜200台</td>
+                            <td>中</td>
+                            <td>中</td>
+                        </tr>
+                        <tr>
+                            <td>中小実運送</td>
+                            <td>10億円〜</td>
+                            <td>数十人</td>
+                            <td>5〜50台</td>
+                            <td>低</td>
+                            <td>低</td>
+                        </tr>
+                        <tr>
+                            <td>零細事業者</td>
+                            <td>数千万円〜</td>
+                            <td>数人</td>
+                            <td>1〜5台</td>
+                            <td>極低</td>
+                            <td>極低</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            
+            <!-- ========== 今後の展望 ========== -->
+            <section id="trends">
+                <div class="trend-section">
+                    <h3>🚀 運輸・物流業界の今後の展望</h3>
+                    
+                    <div class="trend-grid">
+                        <div class="trend-item">
+                            <h4>🤝 業界再編の加速</h4>
+                            <p>M&A活発化、中小の淘汰・統合、資本提携による規模拡大、異業種参入（小売・IT企業）</p>
+                        </div>
+                        
+                        <div class="trend-item">
+                            <h4>🤖 自動化・省人化</h4>
+                            <p>自動運転トラック実用化、倉庫ロボット導入加速、ドローン配送の実証実験、AIによる配車最適化</p>
+                        </div>
+                        
+                        <div class="trend-item">
+                            <h4>🌐 プラットフォーム化</h4>
+                            <p>デジタルマッチング普及、水屋系の淘汰、透明性向上、リアルタイム追跡標準化</p>
+                        </div>
+                        
+                        <div class="trend-item">
+                            <h4>♻ 環境対応強化</h4>
+                            <p>EV・FCV導入、モーダルシフト推進、グリーン物流認証、カーボンニュートラル対応</p>
+                        </div>
+                        
+                        <div class="trend-item">
+                            <h4>📱 デジタル化推進</h4>
+                            <p>電子契約の標準化、ブロックチェーン活用、IoTセンサー普及、ビッグデータ分析</p>
+                        </div>
+                        
+                        <div class="trend-item">
+                            <h4>⚖ 法規制の強化</h4>
+                            <p>2次下請け制限の議論、実運送体制の完全可視化、適正運賃の法定化、下請法の厳格化</p>
+                        </div>
+                        
+                        <div class="trend-item">
+                            <h4>🌏 国際展開加速</h4>
+                            <p>アジア市場の成長、RCEP活用、越境EC物流拡大、グローバルSCM構築</p>
+                        </div>
+                        
+                        <div class="trend-item">
+                            <h4>👥 働き方改革</h4>
+                            <p>労働時間の厳格管理、待遇改善、女性ドライバー増加、ギグワーカー活用</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <h3 style="margin-top: 40px;">🎯 2030年に向けた重点課題</h3>
+                
+                <div class="issue-box">
+                    <h4>最優先課題</h4>
+                    <ul>
+                        <li>ドライバー不足24万人の解消策（自動化・待遇改善）</li>
+                        <li>多重下請け構造の2次下請けまでの制限実現</li>
+                        <li>全契約の書面化・電子化100%達成</li>
+                        <li>適正運賃の業界標準化</li>
+                        <li>カーボンニュートラル達成（2050年目標）</li>
+                    </ul>
+                </div>
+            </section>
+            
+        </div>
+    </div>
+</body>
+</html>
